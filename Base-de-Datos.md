@@ -12,7 +12,7 @@ Adjuntamos una foto de nuestros diagramas y un link de la carpeta en la que est√
 
 ## Explicaci√≥n del diagrama
 
-**Nosotros hemos sacado las entidades: **
+**Nosotros hemos sacado las entidades:**
 * Jugador _(La mas importante porque es de donde hemos sacado todo)_
 * Rol 
 * Partida
