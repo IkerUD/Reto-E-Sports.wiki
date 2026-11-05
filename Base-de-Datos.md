@@ -14,6 +14,6 @@ Adjuntamos una foto de nuestros diagramas y un link de la carpeta en la que estÃ
 
 Nosotros hemos sacado las entidades 
 > Jugador (La mas importante porque es de donde hemos sacado todo)
- - hola
+ hola
 
 
