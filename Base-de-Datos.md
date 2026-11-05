@@ -9,3 +9,11 @@ Adjuntamos una foto de nuestros diagramas y un link de la carpeta en la que estÃ
 [Link de la carpeta de los diagramas](https://github.com/IkerUD/Reto-E-Sports/tree/main/BasesDeDatos)
 
 ![foto del diagrama Relacional y Entidad-Relacion](https://github.com/IkerUD/Reto-E-Sports/blob/main/BasesDeDatos/E-sports%20_%20Base%20de%20Datos_RETO1.png?raw=true)
+
+## ExplicaciÃ³n del diagrama y del planteamiento
+
+Nosotros hemos sacado las entidades 
+> Jugador (La mas importante porque es de donde hemos sacado todo)
+ * 
+
+
