@@ -1,1 +1,1 @@
-Welcome to the Reto-E-Sports wiki!
+Bienvenido a la Wiki del Reto-E-Sports de Amaya, Abigail, Iker y Markel, sobre una aplicación para un torneo de Counter-Strike 2!
