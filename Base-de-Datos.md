@@ -8,7 +8,7 @@ Adjuntamos una foto de nuestros diagramas y un link de la carpeta en la que est√
 
 [Link de la carpeta de los diagramas](https://github.com/IkerUD/Reto-E-Sports/tree/main/BasesDeDatos)
 
-![foto del diagrama Relacional y Entidad-Relacion](https://github.com/IkerUD/Reto-E-Sports/blob/main/BasesDeDatos/E-sports%20_%20Base%20de%20Datos_RETO1.png?raw=true)
+![foto del diagrama Relacional y Entidad-Relacion](https://github.com/IkerUD/Reto-E-Sports/blob/main/BasesDeDatos/E-Sports%20_%20Reto%201.png?raw=true)
 
 ## Explicaci√≥n del diagrama
 
