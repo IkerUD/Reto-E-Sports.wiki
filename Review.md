@@ -10,7 +10,7 @@ La base de datos no hemos logrado finalizarla del todo hasta el ultimo día, en 
 
 ### Digitalización
 
-Para la parte de digitalización, de la que nos hemos ocupado todos a diario, considero que no ha sido un gran problema por lo menos la parte de git en IntelliJ, subir y bajar los archivos no ha costado mucho. Para la parte en la que considero que nos ha costado más es dentro de github, hemos tenido problemas con el reemplazo de archivos y no hemos logrado explorar todas las funciones que incluye, por ejemplo el apartado de "Proyects". Para la proxima fase nos hemos propuesto hacer un uso mas extenso de estos apartados, como dar un uso mayor al apartado de [Issues](https://github.com/IkerUD/Reto-E-Sports/issues).
+Para la parte de digitalización, de la que nos hemos ocupado todos a diario, considero que no ha sido un gran problema por lo menos la parte de git en IntelliJ, subir y bajar los archivos no ha costado mucho. Para la parte en la que considero que nos ha costado más es dentro de github, hemos tenido problemas con el reemplazo de archivos y no hemos logrado explorar todas las funciones que incluye, por ejemplo el apartado de "Projects". Para la proxima fase nos hemos propuesto hacer un uso mas extenso de estos apartados, como dar un uso mayor al apartado de [Issues](https://github.com/IkerUD/Reto-E-Sports/issues).
 
 ### Entornos de Desarrollo
 
