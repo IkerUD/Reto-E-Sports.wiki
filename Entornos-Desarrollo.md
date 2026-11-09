@@ -9,7 +9,7 @@ Entre los no funcionales tenemos funcionalidades como la disponibilidad del prog
 
 Consulta el documento pdf adjuntado abajo para ver la lista completa.
 
-[Requisitos funcionales/no funcionales pdf](https://github.com/IkerUD/Reto-E-Sports/blob/7af5f6faa725ab3b025f74b7034614ef99d0ad00/EntornosDeDesarrollo/ENTORNO%20DE%20DESARROLLOS.pdf)
+[Requisitos funcionales/no funcionales pdf](https://github.com/IkerUD/Reto-E-Sports/blob/147c7d11dfb4eed656f821baf77c76c2ec6aebd4/EntornosDeDesarrollo/Requisitos%20entornos.pdf)
 
 ## Casos de uso
 
