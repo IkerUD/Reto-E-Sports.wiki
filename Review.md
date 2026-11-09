@@ -9,3 +9,11 @@ La base de datos no hemos logrado finalizarla del todo hasta el ultimo día, en 
 ### Digitalización
 
 Para la parte de digitalización, de la que nos hemos ocupado todos a diario, considero que no ha sido un gran problema por lo menos la parte de git en IntelliJ, subir y bajar los archivos no ha costado mucho. Para la parte en la que considero que nos ha costado más es dentro de github, hemos tenido problemas con el reemplazo de archivos y no hemos logrado explorar todas las funciones que incluye, por ejemplo el apartado de "Proyects".
+
+### Entornos de Desarrollo
+
+Este apartado lo hemos ido actualizado poco a poco a diario, corrigiendo los errores y añadiendo funcionalidades nuevas. De esta parte se han encargado principalmente Amaya y Abigail, eso si, la revisión de todo lo que se hacía ha ido pasando por todos. A pesar de que nos hemos comido la cabeza con los requisitos funcionales y no funcionales, porque no sabíamos bien que íbamos a hacer a futuro, considero que no ha sido de los apartados mas complicados.
+
+### Programación
+
+Este apartado ha requerido el apoyo de todos para completarlo, ya que han acabado siendo mas de 300 líneas de código y diferentes funcionalidades. Todos hemos estado involucrados aquí pero las personas que mas tiempo han invertido en esta sección han sido Iker (con la verificación de datos y corrección del programa) y Markel (con el desarrollo del código, la estructura y la recogida de datos junto a Abi). Las rama definitiva que ocupará el "main" es la de Iker, puedes consultar todas las ramas en [Ramas](https://github.com/IkerUD/Reto-E-Sports/branches).
