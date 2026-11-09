@@ -1,6 +1,6 @@
 # Base de datos del proyecto
 
-como todo proyecto de aplicación que requiere de que se guarde / elimine / gestione cualquier tipo de información, se necesita una base de datos asociada a a la aplicación para que pueda gestionar esa información que le estamos dando o pidiendo.
+Como todo proyecto de aplicación que requiere de que se guarde / elimine / gestione cualquier tipo de información, se necesita una base de datos asociada a la aplicación para que pueda gestionar esa información que le estamos dando o pidiendo.
 
 ## Diagramas Relacionales y Entidad-Relación de la base de datos
 
